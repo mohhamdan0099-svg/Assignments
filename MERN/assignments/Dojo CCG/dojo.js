@@ -21,9 +21,6 @@ class Unit extends Card{
         throw new Error( "Target must be a unit and unit must not attack it self!" );
     }
     }
-
-
-
 }
 
 class Effect extends Card{
