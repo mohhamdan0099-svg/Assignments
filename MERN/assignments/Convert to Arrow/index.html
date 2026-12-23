@@ -47,9 +47,8 @@
 
     <script>
 
-        document.getElementById("button").onclick = () => {
-            setBackgroundColorById("paragraph", "blue");
-        };
+        document.getElementById("button").onclick = () =>  setBackgroundColorById("paragraph", "blue");
+           
 
         document.getElementById("alert").onclick = () => {
             alert(getValueFromId("popup-input"));
@@ -63,7 +62,7 @@
             setBackgroundColorById("body", "white");
         };
 
-        const getValueFromId = (id) => {
+        const getValueFromId = id => {
             return document.getElementById(id).value;
         };
 

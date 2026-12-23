@@ -12,6 +12,8 @@ function test(){
     console.log(needle);
 }
 needle = 'haystack';
+console.log(needle)
+
 test();
 
 
@@ -50,8 +52,6 @@ eat();
 
 var mean;
 var food;
-mean();
-console.log(food);
 mean = function() {
     var food;
     food = "chicken";
@@ -60,6 +60,7 @@ mean = function() {
     food = "fish";
     console.log(food);
 }
+mean();
 console.log(food);
 
 
